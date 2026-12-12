@@ -3,7 +3,7 @@
 
 namespace chacha
 {
-int countSaddle(const int* a, int rows, int cols);
+  int countSaddle(const int* a, int rows, int cols);
 }
 
 #endif

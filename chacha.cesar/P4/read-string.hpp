@@ -5,7 +5,7 @@
 
 namespace chacha
 {
-char* readLine(std::istream& in);
+  char* readLine(std::istream& in);
 }
 
 #endif

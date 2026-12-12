@@ -2,15 +2,15 @@
 
 namespace chacha
 {
-bool readMatrix(std::ifstream& in, int* a, int size)
-{
-  for (int i = 0; i < size; ++i)
+  bool readMatrix(std::ifstream& in, int* a, int size)
   {
-    if (!(in >> a[i]))
+    for (int i = 0; i < size; ++i)
     {
-      return false;
+      if (!(in >> a[i]))
+      {
+        return false;
+      }
     }
+    return true;
   }
-  return true;
-}
 }
