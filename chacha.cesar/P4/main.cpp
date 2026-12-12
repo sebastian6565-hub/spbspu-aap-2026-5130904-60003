@@ -8,9 +8,7 @@
 
 int main()
 {
-  char* const input =
-    chacha::readLine(std::cin);
-
+  char* const input = chacha::readLine(std::cin);
 
   if (input == nullptr)
   {
@@ -27,9 +25,7 @@ int main()
   const char* const second = "abc ef";
 
   char* const common = new (std::nothrow) char[std::strlen(input) + 1];
-  char* const top =
-     new (std::nothrow) char[4];
-
+  char* const top = new (std::nothrow) char[4];
 
   if (common == nullptr || top == nullptr)
   {
