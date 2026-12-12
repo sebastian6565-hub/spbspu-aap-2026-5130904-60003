@@ -3,7 +3,6 @@
 #include <iostream>
 #include <limits>
 #include <string>
-
 #include "matrix.hpp"
 #include "variants.hpp"
 
@@ -91,3 +90,4 @@ int main(int argc, char* argv[])
   chacha::run(argc, argv);
   return 0;
 }
+
